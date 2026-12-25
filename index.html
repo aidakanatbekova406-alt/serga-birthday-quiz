@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#151313">
+  <title>Сырга / идеальный вечер</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar"><a class="brand" href="#">S<span>·</span></a><div class="top-note">ДЕНЬ РОЖДЕНИЯ · SPECIAL EDITION</div><div class="flower-mark">✳</div></header>
+  <main id="app">
+    <section class="hero" id="welcome">
+      <div class="hero-copy"><div class="eyebrow"><i></i> 20 ВОПРОСОВ · ДЕНЬ РОЖДЕНИЯ</div><h1>Насколько<br>ты знаешь<br><em>Серёгу?</em></h1><p class="lede">Проверим, кто тут настоящий друг.</p><button class="primary" data-go="join">Войти в игру <span>↗</span></button><button class="text-button" data-go="host">Я ведущая</button></div>
+      <div class="hero-art"><div class="art-frame"><div class="art-label">FLOWER STUDY<br><b>№ 01 — EUSTOMA</b></div><div class="stem stem-a"><i></i><i></i><i></i><i></i></div><div class="stem stem-b"><i></i><i></i><i></i></div><div class="stem stem-c"><i></i><i></i></div><div class="art-caption">для той, что<br>спокойна как тайна</div><span class="art-number">01 / 20</span></div><div class="art-orbit"></div></div>
+      <div class="hero-bottom"><span>Участникам — телефоны</span><span class="line"></span><span>Ведущей — большой экран</span></div>
+    </section>
+    <section class="panel hidden" id="join"><button class="back" data-go="welcome">← Назад</button><div class="eyebrow">УЧАСТНИК · ПОДКЛЮЧЕНИЕ</div><h2>Как тебя<br><em>зовут?</em></h2><p>Имя появится у ведущей в списке участников.</p><label class="field-label" for="player-name">ТВОЁ ИМЯ</label><input id="player-name" maxlength="24" autocomplete="nickname" placeholder="Напиши имя"><label class="field-label" for="room-code">КОД КОМНАТЫ <small>(если ведущая его дала)</small></label><input id="room-code" maxlength="12" placeholder="Например, EUSTOMA"><button class="primary" id="join-button">Подключиться <span>↗</span></button><div id="join-status" class="status"></div></section>
+    <section class="panel hidden" id="waiting"><div class="eyebrow">ТЫ В СПИСКЕ</div><h2>Отлично,<br><em id="waiting-name">гость</em>.</h2><p>Теперь смотри на большой экран. Вопросы и варианты появятся здесь автоматически.</p><div class="waiting-bloom">✳</div><div class="status" id="player-status">Ждём, пока ведущая начнёт игру…</div><div class="question-card hidden" id="player-question"></div><div class="answer-grid" id="answer-grid"></div></section>
+    <section class="panel hidden host-panel" id="host"><button class="back" data-go="welcome">← Назад</button><div class="eyebrow">ПАНЕЛЬ ВЕДУЩЕЙ</div><h2>Комната<br><em>для своих.</em></h2><p>Открой эту страницу на ноутбуке и выведи на экран через HDMI. Друзья подключатся с телефонов по коду.</p><div class="room-box"><div><small>КОД КОМНАТЫ</small><strong id="room-display">EUSTOMA</strong></div><button class="copy-button" id="copy-link">Скопировать ссылку игрокам</button></div><div class="host-controls"><button class="primary" id="start-game">Начать игру <span>↗</span></button><button class="outline" id="next-question">Следующий вопрос</button><button class="outline" id="reveal-answer">Показать ответ</button></div><div class="host-layout"><div class="roster"><div class="section-title">КТО ИГРАЕТ <span id="player-count">0</span></div><ul id="players-list"><li class="empty">Пока никто не подключился</li></ul></div><div class="host-question" id="host-question"><div class="host-placeholder">Здесь появятся вопросы<br>и ответы игроков</div></div></div><div class="status" id="host-status"></div></section>
+  </main>
+  <footer><span>С ДНЁМ РОЖДЕНИЯ, СЫРГА ✳</span><span>БИШКЕК</span></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
